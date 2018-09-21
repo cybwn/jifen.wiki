@@ -87,7 +87,7 @@ public class SignDemo {
         map.put("pid", "1234");
         map.put("cardBatchNo", "1234");
         map.put("password", "11111111");
-        map.put("orderId", "2018092117083031297759");
+        map.put("orderId", "2018092117012312312");
         map.put("customerNo", "1234567890");
         map.put("orderQuantity", String.valueOf(5));// 换购数量
         map.put("orderTime", "2012121212");// 换购时间,YYYYMMDDHH24MISS
